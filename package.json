@@ -1,0 +1,35 @@
+{
+  "name": "storablary",
+  "private": true,
+  "version": "0.5.0",
+  "type": "module",
+  "description": "ストブラリ — あなたの本棚を、創作の素材庫に。refined-8 = タグの追加・編集・削除UI(/tagsページにCRUD統合、組み込みタグ保護、削除カスケード+子タグ親参照クリア)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node scripts/run-tests.mjs",
+    "test:kindle": "node --test src/lib/__tests__/kindleParser.test.js",
+    "test:tags": "node --test src/lib/__tests__/tagAggregation.test.js",
+    "test:amazon": "node --test src/lib/__tests__/amazonUrl.test.js",
+    "test:cover": "node --test src/lib/__tests__/coverFetcher.test.js",
+    "test:bookCreate": "node --test src/lib/__tests__/bookCreate.test.js",
+    "test:migrate": "node --test src/lib/__tests__/migrateFavorites.test.js",
+    "test:gemini": "node --test src/lib/__tests__/geminiClient.test.js",
+    "test:ai": "node --test src/lib/__tests__/aiSummary.test.js",
+    "test:bookSummary": "node --test src/lib/__tests__/bookSummary.test.js",
+    "test:tagCrud": "node --test src/lib/__tests__/tagCrud.test.js",
+    "test:tagOps": "node --test src/lib/__tests__/tagOperations.test.js"
+  },
+  "dependencies": {
+    "dexie": "^4.0.8",
+    "dexie-react-hooks": "^1.1.7",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.0"
+  }
+}
